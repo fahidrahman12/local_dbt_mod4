@@ -1,0 +1,23 @@
+
+target/
+dbt_packages/
+logs/
+
+# Data directory
+data/
+dbt_internal_packages/
+
+# dbt
+target/
+logs/
+dbt_packages/
+
+# DuckDB
+*.duckdb
+*.db
+*.sqlite
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
